@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\pedro.capelin\\.nuget\\packages\\": {}
+    "/Users/pedrohenrique/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\pedro.capelin\\Desktop\\HelloWorld\\HelloWorld.csproj",
+      "projectUniqueName": "/Users/pedrohenrique/Proj_Finan/Projeto_Financeiro/HelloWorld.csproj",
       "projectName": "HelloWorld",
-      "projectPath": "C:\\Users\\pedro.capelin\\Desktop\\HelloWorld\\HelloWorld.csproj",
-      "packagesPath": "C:\\Users\\pedro.capelin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\pedro.capelin\\Desktop\\HelloWorld\\obj\\",
+      "projectPath": "/Users/pedrohenrique/Proj_Finan/Projeto_Financeiro/HelloWorld.csproj",
+      "packagesPath": "/Users/pedrohenrique/.nuget/packages/",
+      "outputPath": "/Users/pedrohenrique/Proj_Finan/Projeto_Financeiro/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\pedro.capelin\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/Users/pedrohenrique/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -67,7 +67,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.400/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
