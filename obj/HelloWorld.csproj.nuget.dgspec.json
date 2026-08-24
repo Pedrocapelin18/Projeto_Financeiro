@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/Users/pedrohenrique/Proj_Finan/Projeto_Financeiro/HelloWorld.csproj": {}
+    "C:\\Users\\pedro.capelin\\Desktop\\HelloWorld\\HelloWorld.csproj": {}
   },
   "projects": {
-    "/Users/pedrohenrique/Proj_Finan/Projeto_Financeiro/HelloWorld.csproj": {
+    "C:\\Users\\pedro.capelin\\Desktop\\HelloWorld\\HelloWorld.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/pedrohenrique/Proj_Finan/Projeto_Financeiro/HelloWorld.csproj",
+        "projectUniqueName": "C:\\Users\\pedro.capelin\\Desktop\\HelloWorld\\HelloWorld.csproj",
         "projectName": "HelloWorld",
-        "projectPath": "/Users/pedrohenrique/Proj_Finan/Projeto_Financeiro/HelloWorld.csproj",
-        "packagesPath": "/Users/pedrohenrique/.nuget/packages/",
-        "outputPath": "/Users/pedrohenrique/Proj_Finan/Projeto_Financeiro/obj/",
+        "projectPath": "C:\\Users\\pedro.capelin\\Desktop\\HelloWorld\\HelloWorld.csproj",
+        "packagesPath": "C:\\Users\\pedro.capelin\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\pedro.capelin\\Desktop\\HelloWorld\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/pedrohenrique/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\pedro.capelin\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -45,6 +45,12 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.1.2, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -61,7 +67,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.400/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
